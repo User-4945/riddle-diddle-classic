@@ -47,4 +47,4 @@ To use it, add `API_NINJAS_KEY` under Vercel's project settings. The function on
 
 ## Credits
 
-Created by FUN Studios.
+Created by User-4945 and Riddle Fiddle Classic Contributors.
